@@ -29,7 +29,7 @@ nonebot-plugin-desearch = ["nonebot_plugin_desearch"]
 
 ## Configure
 
-1. Create an API key in the [Desearch Console](https://console.desearch.ai/).
+1. Create an API key in the [Desearch Console](https://console.desearch.ai/?utm_source=github&utm_medium=referral&utm_campaign=2026-12-nonebot-plugin-desearch).
 2. Set `DESEARCH_API_KEY` in the bot process environment using your hosting
    environment or secret manager. Keep it out of NoneBot `.env` files, which
    NoneBot can include in debug logs.
@@ -51,7 +51,7 @@ different prefix. The reply appears in the chat where the command was invoked.
 
 Each nonempty superuser query requests 10 search results from the Desearch Search
 API, and the bot displays up to three. Search usage is metered separately on the
-account that owns the API key. See [Desearch API pricing](https://www.desearch.ai/pricing).
+account that owns the API key. See [Desearch API pricing](https://www.desearch.ai/pricing?utm_source=github&utm_medium=referral&utm_campaign=2026-12-nonebot-plugin-desearch).
 
 ## Uninstall
 
@@ -73,6 +73,6 @@ restart the bot.
 
 ## Support
 
-For plugin or API help, contact [Desearch Support](https://www.desearch.ai/contact).
+For plugin or API help, contact [Desearch Support](https://www.desearch.ai/contact?utm_source=github&utm_medium=referral&utm_campaign=2026-12-nonebot-plugin-desearch).
 Include the plugin version, adapter and a brief description. Keep API keys out of
 your report.
